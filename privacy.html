@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – ATMS Translation Helper</title>
+  <style>
+    body {
+      max-width: 680px;
+      margin: 48px auto;
+      padding: 0 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      color: #222;
+    }
+    h1 { font-size: 24px; margin-bottom: 4px; }
+    h2 { font-size: 17px; margin-top: 32px; margin-bottom: 8px; }
+    p, ul { margin: 0 0 12px; }
+    ul { padding-left: 20px; }
+    .updated { color: #666; font-size: 13px; margin-bottom: 32px; }
+    a { color: #1a73e8; }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: May 2026</p>
+
+  <p>
+    ATMS Translation Helper ("the Extension") is a Chrome browser extension that
+    provides AI-assisted translation for the Amazon Translation Management System
+    (ATMS). This policy explains what data the Extension handles and how.
+  </p>
+
+  <h2>Data we do NOT collect</h2>
+  <p>The Extension does not collect, transmit, or store any data on our own servers.
+  We have no backend, no analytics, and no telemetry. We never see your data.</p>
+
+  <h2>Data stored locally in your browser</h2>
+  <p>The Extension stores the following exclusively in your browser using
+  Chrome's built-in storage APIs:</p>
+  <ul>
+    <li><strong>API keys</strong> — keys for AI providers (e.g. Gemini, OpenAI) and
+        Google Translate that you enter in the extension popup. These are stored in
+        <code>chrome.storage.sync</code>, which means Chrome may sync them to your
+        other signed-in devices via your Google account. They are never sent anywhere
+        except directly to the respective provider's API when you trigger a
+        translation.</li>
+    <li><strong>Skill settings</strong> — domain context prompts, glossary terms,
+        Do-Not-Translate lists, few-shot examples, and project profiles you create.
+        Stored in <code>chrome.storage.sync</code>.</li>
+    <li><strong>Usage statistics</strong> — local counts of API requests, token usage,
+        and estimated costs. Stored in <code>chrome.storage.local</code> and never
+        leaves your device.</li>
+    <li><strong>Translation cache</strong> — recent translation results cached in
+        <code>sessionStorage</code> to avoid redundant API calls. Cleared automatically
+        when you close the browser tab.</li>
+  </ul>
+
+  <h2>Data sent to third-party APIs</h2>
+  <p>When you click the Translate button, the source text from the ATMS segment is
+  sent directly from your browser to the AI provider APIs you have configured
+  (e.g. Google Gemini, OpenAI, Google Translate). This communication goes directly
+  between your browser and the provider — the Extension author is not involved.
+  Each provider's own privacy policy governs how they handle that data:</p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>
+        (covers Gemini API and Google Translate API)</li>
+    <li><a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI Privacy Policy</a></li>
+  </ul>
+  <p>If you add custom providers, the same applies — source text is sent directly to
+  whatever endpoint URL you configure.</p>
+
+  <h2>Permissions</h2>
+  <p>The Extension requests the following Chrome permissions:</p>
+  <ul>
+    <li><strong>storage</strong> — to save your API keys and skill settings.</li>
+    <li><strong>host permissions (all URLs)</strong> — required because users can
+        configure custom AI provider endpoints with arbitrary URLs. The Extension
+        only makes network requests to the API endpoints you explicitly configure in
+        the Providers tab.</li>
+  </ul>
+
+  <h2>Children's privacy</h2>
+  <p>The Extension is not directed at children under 13 and we do not knowingly
+  handle data from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted at this URL with a
+  revised date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Email:
+    <a href="mailto:david12cho@gmail.com">david12cho@gmail.com</a>
+  </p>
+
+</body>
+</html>
